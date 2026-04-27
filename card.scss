@@ -1,0 +1,57 @@
+.card {
+  height: 1200px;
+  padding: 10px 115px;
+  gap: 30px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  .cards {
+    padding-top: 15px;
+    gap: 25px;
+    .text3 {
+      width: 330px;
+      height: 213px;
+      background-color: #3b3b3b;
+      position: relative;
+      top: -10px;
+      border-bottom-left-radius: 16px;
+      border-bottom-right-radius: 16px;
+      padding: 20px 30px;
+      h5 {
+        @include font(600, 22px, 0%, #ffffff);
+      }
+      h6 {
+        @include font(400, 16px, 0%, #ffffff);
+        display: flex;
+        gap: 12px;
+        font-family: "Space Mono";
+      }
+      .price {
+        display: flex;
+        margin-top: 25px;
+        small {
+          @include font(400, 12px, 0%, #858584);
+          font-family: "Space Mono";
+        }
+        .ETH {
+          @include font(400, 16px, 0%, #ffffff);
+          margin-top: 25px;
+          margin-left: -35px;
+          width: 114px;
+          height: 22px;
+        }
+        .Bid {
+          @include font(400, 16px, 0%, #ffffff);
+          margin-top: 25px;
+          margin-left: 85px;
+          position: relative;
+          right: 80px;
+        }
+        .High {
+          @include font(400, 12px, 0%, #858584);
+          font-family: "Space Mono";
+          margin-left: 120px;
+        }
+      }
+    }
+  }
+}

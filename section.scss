@@ -1,0 +1,32 @@
+h1 {
+  @include font(600, 51px, 0%, #ffffff);
+}
+section {
+  padding: 100px 115px;
+  .spns {
+    display: flex;
+    margin-top: 30px;
+    gap: 80px;
+    h4 {
+      @include font(700, 28px, 0%, #ffffff);
+      font-family: "Space Mono";
+      span {
+        font-family: "Work Sans";
+        @include font(400, 22px, 0%, #ffffff);
+      }
+    }
+  }
+  h5 {
+    @include font(700, 22px, 0%, #858584);
+    margin-top: 30px;
+  }
+  p {
+    @include font(400, 22px, 0%, #FFFFFF);
+    font-family: "Work Sans";
+  }
+  .btn{
+    position: relative;
+    left: 760px;
+    top: -360px;
+  }
+}
